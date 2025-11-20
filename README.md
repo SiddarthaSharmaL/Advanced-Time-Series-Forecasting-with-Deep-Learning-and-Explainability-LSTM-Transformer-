@@ -1,6 +1,6 @@
 ---
 
- **Advanced Time Series Forecasting with Deep Learning & Explainability**
+ ## **Advanced Time Series Forecasting with Deep Learning & Explainability**
 
 This project demonstrates multivariate time-series forecasting using **LSTM** and **Transformer-based models** (Seq2Seq, Informer, Autoformer, TFT). It integrates **explainability (XAI)** tools such as SHAP, attention visualization, and Integrated Gradients to provide transparent, interpretable deep-learning forecasts.
 
