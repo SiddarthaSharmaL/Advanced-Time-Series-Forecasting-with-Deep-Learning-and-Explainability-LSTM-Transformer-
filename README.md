@@ -1,56 +1,17 @@
----
+Advanced Time Series Forecasting with Deep Learning and Explainability (LSTM/Transformer)
 
- ## **Advanced Time Series Forecasting with Deep Learning & Explainability**
+This project explores advanced techniques for multivariate time-series forecasting using deep learning models, including LSTMs, Seq2Seq architectures, and Transformer-based models (Informer, Autoformer, Temporal Fusion Transformer). The goal is to build accurate, scalable forecasting systems while providing transparent and interpretable predictions through modern Explainable AI (XAI) methods.
 
-This project demonstrates multivariate time-series forecasting using **LSTM** and **Transformer-based models** (Seq2Seq, Informer, Autoformer, TFT). It integrates **explainability (XAI)** tools such as SHAP, attention visualization, and Integrated Gradients to provide transparent, interpretable deep-learning forecasts.
+The workflow covers:
 
----
+Data preprocessing (scaling, sliding windows, time features)
 
-## **Features**
+Deep learning architectures for short- and long-term forecasting
 
-* LSTM, GRU, Seq2Seq, Transformer, TFT
-* Multi-step & multi-horizon forecasting
-* SHAP, attention maps, IG explainability
-* Sliding windows, feature engineering, normalization
-* Uncertainty estimation (quantile loss / MC dropout)
+Attention mechanisms and feature selection networks
 
----
+Model explainability using SHAP values, attention visualization, and Integrated Gradients
 
-## **Project Structure**
+Uncertainty estimation through quantile loss and Monte Carlo dropout
 
-```
-models/        # LSTM + Transformer architectures
-utils/         # Preprocessing helpers
-explainability/# SHAP, attention, IG scripts
-notebooks/     # Training & evaluation
-data/          # Dataset folder
-```
-
----
-
-## **Setup**
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## **Train**
-
-```bash
-python train.py --model lstm
-python train.py --model transformer
-```
-
----
- **Explainability**
-
-```bash
-python explainability/shap_analysis.py
-python explainability/attention_visualize.py
-```
-
----
-
-
+This combination of forecasting + explainability ensures models are not only accurate but also interpretable, making them suitable for real-world domains such as finance, energy, IoT, and predictive maintenance.
